@@ -1,124 +1,86 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=16&duration=3000&pause=800&color=4A90D9&center=true&vCenter=true&width=700&lines=Cloud+%26+Full+Stack+Engineer;AWS+Certified+%7C+Cloud+Architecture;AI+%26+LLM+Integration+Engineer;Building+Scalable%2C+Intelligent+Systems)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Muhammad%20Noman%20Ijaz&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=DevOps%20and%20Cloud%20Engineer&descAlignY=57&descSize=17" width="100%" alt="Muhammad Noman Ijaz, DevOps and Cloud Engineer"/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=3B8EA5&center=true&vCenter=true&width=600&lines=AWS+Cloud+Infrastructure;Linux+%C2%B7+Docker+%C2%B7+Nginx;Monitoring+with+Prometheus+and+Grafana)](https://git.io/typing-svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2C5364?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadnomanijaz/)
+[![Email](https://img.shields.io/badge/Email-2C5364?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadnomanijaz69@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=muhammadnomanijaz1889&style=for-the-badge&color=2C5364&label=Views)
 
 </div>
 
 ---
 
+## About Me
+
+I'm a DevOps and Cloud Engineer based in Lahore, focused on building infrastructure that is secure, observable and easy to maintain. I study BS IT at Bahria University, where I'm a member of the AWS cloud community.
+
+---
+
+## Tech Stack
+
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=muhammadnomanijaz1889&style=flat-square&color=4A90D9&label=Profile+Views)
-&nbsp;&nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/muhammadnomanijaz1889?style=flat-square&color=4A90D9&label=Followers)](https://github.com/muhammadnomanijaz1889)
+<img src="https://skillicons.dev/icons?i=aws,linux,debian,docker,nginx,prometheus,grafana,git,github,python,nodejs&perline=11" alt="AWS, Linux, Debian, Docker, Nginx, Prometheus, Grafana, Git, GitHub, Python, Node.js"/>
 
 </div>
 
 ---
 
-# Muhammad Noman Ijaz
+## AWS Cloud
 
-**Cloud & Full Stack Engineer · AI Integration Specialist · LLM Systems Developer**
-
-I design and build scalable, cloud-native applications and AI-powered systems. My work spans AWS cloud infrastructure, end-to-end full stack development, and the integration of large language models into production-grade products. I focus on writing clean, maintainable code and architecting systems that perform reliably at scale.
-
----
-
-## Cloud Computing · AWS
-
-| Service | Scope |
+| Area | Services |
 |---|---|
-| Amazon EC2 | Virtual server provisioning, lifecycle management, and AMI configuration |
-| Amazon S3 | Secure object storage, bucket policies, and storage class optimization |
-| Amazon VPC | Network design, public and private subnets, Security Groups, and NACLs |
-| IAM | Users, groups, roles, policies, RBAC, and Principle of Least Privilege |
-| Amazon RDS | MySQL deployment, Multi-AZ high availability, and automated backups |
-| Amazon DynamoDB | NoSQL table design and high-throughput workload management |
-| AWS Lambda | Serverless function development and event-driven architecture |
-| Elastic Load Balancing | Application Load Balancer configuration and health check management |
-| EC2 Auto Scaling | Launch Templates, scaling policies, and fault-tolerant architecture |
-| Amazon CloudWatch | Metrics, alarms, dashboards, and performance monitoring |
-| Amazon Bedrock | Generative AI application development on managed foundation models |
-| Amazon Q | AI-assisted cloud development and automated security scanning |
+| **Compute** | EC2 · Lambda · Auto Scaling |
+| **Networking** | VPC · Elastic Load Balancing · Security Groups · NACLs |
+| **Storage and Databases** | S3 · RDS · DynamoDB |
+| **Security** | IAM · Role-based access · Least privilege |
+| **Monitoring** | CloudWatch metrics, alarms and dashboards |
+| **AI Services** | Amazon Bedrock · Amazon Q |
 
-**Certification:** AWS Cloud Technical Essentials · 100% Final Assessment · 100% Lab Scores
+**Networking fundamentals:** IPv4 and IPv6 · Routing · Ethernet · Troubleshooting
 
 ---
 
-## Full Stack Development
+## Featured Project · DevHost
 
-**Frontend**
+A self-hosted developer platform, built as an independent project.
 
-```
-React.js · Next.js · TypeScript · JavaScript ES6+ · Tailwind CSS · Bootstrap
-```
-
-**Backend**
-
-```
-Node.js · Express.js · Python · FastAPI
-```
-
-**Database & Infrastructure**
-
-```
-MongoDB · Firebase · Git · GitHub · Vercel · Netlify · AWS
-```
-
-**Integrations**
-
-Secure RESTful APIs · JWT and OAuth Authentication · Stripe Payment Systems · WebSockets · WebRTC · Real-time Application Architecture
+- **Platform:** Debian Linux with Docker and Nginx
+- **Access:** Tailscale networking with separated developer access
+- **Observability:** Prometheus and Grafana
 
 ---
 
-## AI & LLM Engineering
+## Currently Learning
 
-```
-OpenAI · Gemini · Groq · LangChain · LangGraph
-Retrieval-Augmented Generation (RAG) · Agentic AI Systems
-Prompt Engineering · Multimodal AI · Conversational AI · Intelligent Automation
-```
-
-I build AI-powered applications including multi-LLM pipelines, RAG-based knowledge systems, autonomous agent workflows, and production-ready chatbots integrated with external APIs and business systems.
+![Terraform](https://img.shields.io/badge/Terraform-203A43?style=flat-square&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-203A43?style=flat-square&logo=kubernetes&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-203A43?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
 
-## What I Build
+## Licenses and Certifications
 
-```
-Cloud-native AWS applications and infrastructure
-Scalable MERN Stack web platforms
-AI-powered SaaS products and LLM-driven tools
-Real-time communication and collaboration systems
-Document intelligence and RAG knowledge bases
-Business dashboards and management platforms
-Secure backend APIs and serverless architectures
-Startup MVPs from concept to production
-```
-
----
-
-## Current Focus
-
-| Domain | Direction |
-|---|---|
-| Cloud Architecture | Designing resilient, multi-AZ AWS deployments |
-| AI Engineering | Building production LLM agents and RAG pipelines |
-| Full Stack | Developing scalable SaaS products end-to-end |
-| Automation | Engineering workflow automation with AI and APIs |
+| Certification | Issuer | Issued | Verify |
+|---|---|---|---|
+| **Building Data Lakes on AWS** | Amazon Web Services | Aug 2026 | [View](https://www.coursera.org/account/accomplishments/records/LVMTVX6W2T9U) |
+| **Architecting Solutions on AWS** | Amazon Web Services | Jul 2026 | [View](https://www.coursera.org/account/accomplishments/records/9NUB3V7NRZVH) |
+| **AWS Cloud Practitioner Essentials** | Amazon Web Services | Jul 2026 | [Course](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7) |
+| **AWS Cloud Technical Essentials** | Coursera | Jun 2026 | [View](https://www.coursera.org/account/accomplishments/records/4ON0RWDMJ650) |
+| **AWS Cloud Solutions Architect** | Coursera | Sep 2026 | [View](https://coursera.org/share/4087dbaad764a0a56b9a01aa8915b5b1) |
+| **Solutions Architect Associate Coursework** | Coursera | Sep 2026 | [View](https://coursera.org/share/3258ba0fd456b39e2eb8b8b31ec7c3d3) |
+| **Networking Basics** | Cisco Networking Academy | Nov 2026 | [View](https://www.credly.com/badges/fb3a3ffc-22e7-4bb1-b3f4-8e03f59e13a8) |
 
 ---
 
-## Connect
-
-**Email** · muhammadnomanijaz69@gmail.com  
-**LinkedIn** · [linkedin.com/in/muhammadnomanijaz](https://www.linkedin.com/in/muhammadnomanijaz/)  
-**GitHub** · [github.com/muhammadnomanijaz1889](https://github.com/muhammadnomanijaz1889)
-
----
+## GitHub Activity
 
 <div align="center">
 
-*Building at the intersection of Cloud Infrastructure, Full Stack Engineering, and Artificial Intelligence.*
+<img src="https://streak-stats.demolab.com?user=muhammadnomanijaz1889&hide_border=true&background=00000000&ring=3B8EA5&fire=3B8EA5&currStreakLabel=3B8EA5&sideNums=3B8EA5&sideLabels=3B8EA5&currStreakNum=3B8EA5&dates=808B96" alt="GitHub streak"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt=""/>
 
 </div>
